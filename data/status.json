@@ -1,17 +1,71 @@
-{"updatedAt":1796934523305,
-"promos":[
-{"title":"LEGO.com: free Festive Gingerbread Lantern (40904)","detail":"Free gift when you spend $80+ on LEGO.com, while stocks last","ends":"Dec 16","url":"https://www.lego.com/en-us/page/lego-offers-promotions"},
-{"title":"LEGO.com: Spend and Save, code SAVEMORE26","detail":"$30 off $200+ or $50 off $300+","ends":"Dec 16","url":"https://www.lego.com/en-us/page/lego-offers-promotions"},
-{"title":"LEGO.com: 20-40% off selected sets","detail":"About 20 sets on sale, e.g. Tower Bridge 35% off","ends":"Dec 20","url":"https://www.lego.com/en-us/page/lego-offers-promotions"},
-{"title":"Barnes & Noble: 25% off select LEGO","detail":"Doesn't combine with the Premium Member discount","ends":"Dec 26","url":"https://www.barnesandnoble.com/shop/25-off-select-lego-10912"},
-{"title":"Barnes & Noble: free LEGO Minifigure Bookends","detail":"With any $75 LEGO purchase, while supplies last","ends":"Dec 31","url":"https://www.barnesandnoble.com/terms/261126-free-lego-minifigure-bookends-with-any-usd75-lego-purchase"},
-{"title":"Macy's: up to 40% off select LEGO sets","detail":"Friends & Family sale, reported as ending today; extra 10% off select toys with code FRIEND","ends":"Dec 10","url":"https://www.livingrichwithcoupons.com/2026/12/40-off-lego-building-sets-at-macys.html"}
-],
-"sources":[
-{"name":"Brickfact deals","url":"https://brickfact.com/deals"},
-{"name":"Brickfact theme pages","url":"https://brickfact.com/themes/star-wars"},
-{"name":"LEGO.com offers","url":"https://www.lego.com/en-us/page/lego-offers-promotions"},
-{"name":"Barnes & Noble","url":"https://www.barnesandnoble.com/shop/25-off-select-lego-10912"},
-{"name":"Living Rich With Coupons (Macy's)","url":"https://www.livingrichwithcoupons.com/2026/12/40-off-lego-building-sets-at-macys.html"},
-{"name":"Brickset","url":"https://brickset.com/sets/theme-Star-Wars/year-2027"}
-]}
+{
+ "updatedAt": 1797005528733,
+ "promos": [
+  {
+   "title": "LEGO.com: free Festive Gingerbread Lantern (40904)",
+   "detail": "Free gift when you spend $80+ on LEGO.com, while stocks last",
+   "ends": "Dec 16",
+   "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
+  },
+  {
+   "title": "LEGO.com: Spend and Save, code SAVEMORE26",
+   "detail": "$30 off $200+ or $50 off $300+ (Tower Bridge excluded)",
+   "ends": "Dec 16",
+   "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
+  },
+  {
+   "title": "LEGO.com: free Simpsons Living Room (Insiders)",
+   "detail": "Free with The Simpsons: Krusty Burger, Insiders members only, while supplies last",
+   "ends": "Dec 16",
+   "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
+  },
+  {
+   "title": "LEGO.com: 20-40% off selected sets",
+   "detail": "About 20 sets on sale, e.g. Tower Bridge 35% off",
+   "ends": "Dec 20",
+   "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
+  },
+  {
+   "title": "Barnes & Noble: 25% off select LEGO",
+   "detail": "Doesn't combine with the Premium Member discount",
+   "ends": "Dec 26",
+   "url": "https://www.barnesandnoble.com/shop/25-off-select-lego-10912"
+  },
+  {
+   "title": "Barnes & Noble: free LEGO Minifigure Bookends",
+   "detail": "With any $75 LEGO purchase, while supplies last",
+   "ends": "Dec 31",
+   "url": "https://www.barnesandnoble.com/terms/261126-free-lego-minifigure-bookends-with-any-usd75-lego-purchase"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Brickfact deals",
+   "url": "https://brickfact.com/deals"
+  },
+  {
+   "name": "Brickfact theme pages",
+   "url": "https://brickfact.com/themes/technic"
+  },
+  {
+   "name": "Brick Discounts",
+   "url": "https://brickdiscounts.com/"
+  },
+  {
+   "name": "LEGO.com offers",
+   "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
+  },
+  {
+   "name": "Barnes & Noble",
+   "url": "https://www.barnesandnoble.com/shop/25-off-select-lego-10912"
+  },
+  {
+   "name": "StoneWars",
+   "url": "https://stonewars.com/"
+  },
+  {
+   "name": "Jay's Brick Blog",
+   "url": "https://jaysbrickblog.com/"
+  }
+ ]
+}
