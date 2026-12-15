@@ -1,85 +1,89 @@
 {
-    "updatedAt":  1797266272368,
-    "promos":  [
-                   {
-                       "title":  "LEGO.com: free Festive Gingerbread Lantern (40904)",
-                       "detail":  "Free gift when you spend over $80 on LEGO.com, while stocks last",
-                       "ends":  "Dec 16",
-                       "url":  "https://www.lego.com/en-us/page/lego-offers-promotions",
-                       "retailerUrl":  "https://www.lego.com/en-us/page/lego-offers-promotions"
-                   },
-                   {
-                       "title":  "LEGO.com: Spend and Save, code SAVEMORE26",
-                       "detail":  "$30 off $200+ or $50 off $300+; some products excluded",
-                       "ends":  "Dec 16",
-                       "url":  "https://www.lego.com/en-us/page/lego-offers-promotions",
-                       "retailerUrl":  "https://www.lego.com/en-us/page/lego-offers-promotions"
-                   },
-                   {
-                       "title":  "LEGO.com: free Simpsons Living Room (Insiders)",
-                       "detail":  "Free with The Simpsons: Krusty Burger (10352), Insiders members only, while supplies last",
-                       "ends":  "Dec 16",
-                       "url":  "https://www.lego.com/en-us/page/lego-offers-promotions",
-                       "retailerUrl":  "https://www.lego.com/en-us/page/lego-offers-promotions"
-                   },
-                   {
-                       "title":  "LEGO.com: sale on selected sets",
-                       "detail":  "E.g. Williams FW14B $47.99, Ford Anglia $55.99, Flower Arrangement $76.99",
-                       "ends":  "Dec 20",
-                       "url":  "https://www.lego.com/en-us/page/lego-offers-promotions",
-                       "retailerUrl":  "https://www.lego.com/en-us/page/lego-offers-promotions"
-                   },
-                   {
-                       "title":  "Barnes \u0026 Noble: 25% off select LEGO",
-                       "detail":  "Doesn\u0027t combine with the Premium Member discount",
-                       "ends":  "Dec 26",
-                       "url":  "https://www.barnesandnoble.com/shop/25-off-select-lego-10912",
-                       "retailerUrl":  "https://www.barnesandnoble.com/shop/25-off-select-lego-10912"
-                   },
-                   {
-                       "title":  "Barnes \u0026 Noble: free LEGO Minifigure Bookends",
-                       "detail":  "With any $75 LEGO purchase (ship-to-home online); toggle it at checkout; while supplies last",
-                       "ends":  "Dec 31",
-                       "url":  "https://www.barnesandnoble.com/terms/261126-free-lego-minifigure-bookends-with-any-usd75-lego-purchase",
-                       "retailerUrl":  "https://www.barnesandnoble.com/terms/261126-free-lego-minifigure-bookends-with-any-usd75-lego-purchase"
-                   }
-               ],
-    "sources":  [
-                    {
-                        "name":  "Brickfact deals",
-                        "url":  "https://brickfact.com/deals"
-                    },
-                    {
-                        "name":  "Brickfact theme pages",
-                        "url":  "https://brickfact.com/themes/technic"
-                    },
-                    {
-                        "name":  "Brick Discounts",
-                        "url":  "https://brickdiscounts.com/"
-                    },
-                    {
-                        "name":  "LEGO.com offers",
-                        "url":  "https://www.lego.com/en-us/page/lego-offers-promotions"
-                    },
-                    {
-                        "name":  "Barnes \u0026 Noble",
-                        "url":  "https://www.barnesandnoble.com/shop/25-off-select-lego-10912"
-                    },
-                    {
-                        "name":  "StoneWars",
-                        "url":  "https://stonewars.com/news/"
-                    },
-                    {
-                        "name":  "Jay\u0027s Brick Blog",
-                        "url":  "https://jaysbrickblog.com/"
-                    },
-                    {
-                        "name":  "Brick Watchlist",
-                        "url":  "https://www.brickwatchlist.com/blog"
-                    },
-                    {
-                        "name":  "StudSource Star Wars leaks",
-                        "url":  "https://www.studsource.shop/2026/07/11/lego-star-wars-2027-leaks/"
-                    }
-                ]
+  "updatedAt": 1797351894715,
+  "promos": [
+    {
+      "title": "LEGO.com: free Festive Gingerbread Lantern (40904)",
+      "detail": "Free gift when you spend over $80 on LEGO.com, one per household, while stocks last",
+      "ends": "Dec 16",
+      "url": "https://www.lego.com/en-us/page/lego-offers-promotions",
+      "retailerUrl": "https://www.lego.com/en-us/page/lego-offers-promotions"
+    },
+    {
+      "title": "LEGO.com: Spend and Save, code SAVEMORE26",
+      "detail": "$30 off $200+ or $50 off $300+; excludes Tower Bridge, pre-orders and some other sets",
+      "ends": "Dec 16",
+      "url": "https://www.lego.com/en-us/page/lego-offers-promotions",
+      "retailerUrl": "https://www.lego.com/en-us/page/lego-offers-promotions"
+    },
+    {
+      "title": "LEGO.com: free Simpsons Living Room (Insiders)",
+      "detail": "Free with The Simpsons: Krusty Burger (10352), Insiders members only, while supplies last",
+      "ends": "Dec 16",
+      "url": "https://www.lego.com/en-us/page/lego-offers-promotions",
+      "retailerUrl": "https://www.lego.com/en-us/page/lego-offers-promotions"
+    },
+    {
+      "title": "LEGO.com: sale on selected sets",
+      "detail": "30-40% off listed sets, e.g. Williams FW14B $47.99 and Ford Anglia $55.99",
+      "ends": "Dec 20",
+      "url": "https://www.lego.com/en-us/page/lego-offers-promotions",
+      "retailerUrl": "https://www.lego.com/en-us/page/lego-offers-promotions"
+    },
+    {
+      "title": "Barnes & Noble: 25% off select LEGO",
+      "detail": "Doesn't combine with the Premium Member discount",
+      "ends": "Dec 26",
+      "url": "https://www.barnesandnoble.com/shop/25-off-select-lego-10912",
+      "retailerUrl": "https://www.barnesandnoble.com/shop/25-off-select-lego-10912"
+    },
+    {
+      "title": "Barnes & Noble: free LEGO Minifigure Bookends",
+      "detail": "With any $75 LEGO purchase (ship-to-home online); toggle it at checkout; while supplies last",
+      "ends": "Dec 31",
+      "url": "https://www.barnesandnoble.com/terms/261126-free-lego-minifigure-bookends-with-any-usd75-lego-purchase",
+      "retailerUrl": "https://www.barnesandnoble.com/terms/261126-free-lego-minifigure-bookends-with-any-usd75-lego-purchase"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Brickfact deals",
+      "url": "https://brickfact.com/deals"
+    },
+    {
+      "name": "Brickfact theme pages",
+      "url": "https://brickfact.com/themes/star-wars"
+    },
+    {
+      "name": "Brick Discounts",
+      "url": "https://brickdiscounts.com/"
+    },
+    {
+      "name": "LEGO.com offers",
+      "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
+    },
+    {
+      "name": "Barnes & Noble",
+      "url": "https://www.barnesandnoble.com/shop/25-off-select-lego-10912"
+    },
+    {
+      "name": "StoneWars",
+      "url": "https://stonewars.com/news/"
+    },
+    {
+      "name": "Jay's Brick Blog",
+      "url": "https://jaysbrickblog.com/"
+    },
+    {
+      "name": "Brick Watchlist",
+      "url": "https://www.brickwatchlist.com/blog/new-lego-sets-january-2027"
+    },
+    {
+      "name": "StudSource Star Wars leaks",
+      "url": "https://www.studsource.shop/2026/07/11/lego-star-wars-2027-leaks/"
+    },
+    {
+      "name": "Imagination Brickshop BrickCast",
+      "url": "https://imaginationbrickshop.podbean.com/"
+    }
+  ]
 }
