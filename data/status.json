@@ -1,7 +1,12 @@
 {
-  "updatedAt": 1797517447113,
-  "checkedAt": 1797628195805,
+  "updatedAt": 1797628347267,
   "promos": [
+    {
+      "detail": "Over 50 LEGO items on sale, with free shipping at $39+",
+      "ends": "Dec 20",
+      "title": "Macy's: up to 50% off LEGO (Great Gifts Sale)",
+      "url": "https://www.dealnews.com/LEGO-Great-Gifts-Sale-at-Macys-Up-to-50-off-free-shipping-w-39/22515917.html"
+    },
     {
       "detail": "Free gift when you spend $130+ on LEGO Harry Potter sets, one per household, while stocks last",
       "ends": "Dec 24",
@@ -37,12 +42,12 @@
       "url": "https://brickfact.com/deals"
     },
     {
-      "name": "Brickfact Technic theme",
-      "url": "https://brickfact.com/themes/technic"
+      "name": "Brickfact set pages",
+      "url": "https://brickfact.com/sets/lego-star-wars-grogus-homestead-75443"
     },
     {
-      "name": "Brickfact set pages",
-      "url": "https://brickfact.com/sets/lego-art-love-31214"
+      "name": "Brick Discounts",
+      "url": "https://brickdiscounts.com"
     },
     {
       "name": "LEGO.com offers",
@@ -53,24 +58,24 @@
       "url": "https://www.barnesandnoble.com/shop/25-off-select-lego-10912"
     },
     {
-      "name": "DealNews (Kohl's/Macy's check)",
-      "url": "https://www.dealnews.com/LEGO-Building-Set-Deals-at-Macys-Up-to-40-off-free-shipping-w-39/22459252.html"
+      "name": "DealNews (Macy's sale)",
+      "url": "https://www.dealnews.com/LEGO-Great-Gifts-Sale-at-Macys-Up-to-50-off-free-shipping-w-39/22515917.html"
     },
     {
       "name": "StoneWars rumors",
       "url": "https://stonewars.com/rumors/"
     },
     {
-      "name": "StoneWars news",
-      "url": "https://stonewars.com/news/"
-    },
-    {
       "name": "Jay's Brick Blog",
       "url": "https://jaysbrickblog.com/"
     },
     {
+      "name": "StudSource Star Wars leak list",
+      "url": "https://www.studsource.shop/2026/07/11/lego-star-wars-2027-leaks/"
+    },
+    {
       "name": "Brick Watchlist",
-      "url": "https://www.brickwatchlist.com/blog/new-lego-sets-january-2027"
+      "url": "https://www.brickwatchlist.com/blog/new-lego-sets-2027"
     }
   ]
 }
