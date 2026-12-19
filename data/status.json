@@ -1,22 +1,27 @@
 {
-  "updatedAt": 1797628347267,
-  "checkedAt": 1797715103074,
+  "updatedAt": 1797715340000,
   "promos": [
     {
-      "detail": "Over 50 LEGO items on sale, with free shipping at $39+",
+      "detail": "57 LEGO items on sale; free shipping at $39+ for Star Rewards members (free to join)",
       "ends": "Dec 20",
       "title": "Macy's: up to 50% off LEGO (Great Gifts Sale)",
       "url": "https://www.dealnews.com/LEGO-Great-Gifts-Sale-at-Macys-Up-to-50-off-free-shipping-w-39/22515917.html"
     },
     {
-      "detail": "Free gift when you spend $130+ on LEGO Harry Potter sets, one per household, while stocks last",
+      "detail": "Over 200 LEGO sets listed; free shipping at $49+, plus $10 Kohl's Cash per $50 spent",
+      "ends": "Dec 20",
+      "title": "Kohl's: up to 40% off LEGO (last-minute holiday deals)",
+      "url": "https://www.dealnews.com/LEGO-Last-Minute-Holiday-Deals-at-Kohls-Up-to-40-off-free-shipping-w-49/22519050.html"
+    },
+    {
+      "detail": "Free gift when you spend $130+ on LEGO Harry Potter sets, while supplies last",
       "ends": "Dec 24",
       "retailerUrl": "https://www.lego.com/en-us/page/lego-offers-promotions",
       "title": "LEGO.com: free Borgin and Burkes: Floo Network (40695)",
       "url": "https://jaysbrickblog.com/news/lego-winter-gazebo-and-borgin-and-burkes-floo-network-gwps-return/"
     },
     {
-      "detail": "About 30-40% off listed sets, e.g. Williams FW14B $47.99, Ford Anglia $55.99, Flower Arrangement $76.99",
+      "detail": "About 20-40% off listed sets, e.g. Williams FW14B $47.99, Ford Anglia $55.99, Flower Arrangement $76.99",
       "ends": "No end date shown",
       "retailerUrl": "https://www.lego.com/en-us/categories/sales-and-deals",
       "title": "LEGO.com: sale on selected sets",
@@ -39,12 +44,8 @@
   ],
   "sources": [
     {
-      "name": "Brickfact deals",
-      "url": "https://brickfact.com/deals"
-    },
-    {
-      "name": "Brickfact set pages",
-      "url": "https://brickfact.com/sets/lego-star-wars-grogus-homestead-75443"
+      "name": "Bricks Value",
+      "url": "https://bricksvalue.com/lego-deals"
     },
     {
       "name": "Brick Discounts",
@@ -61,6 +62,10 @@
     {
       "name": "DealNews (Macy's sale)",
       "url": "https://www.dealnews.com/LEGO-Great-Gifts-Sale-at-Macys-Up-to-50-off-free-shipping-w-39/22515917.html"
+    },
+    {
+      "name": "DealNews (Kohl's sale)",
+      "url": "https://www.dealnews.com/LEGO-Last-Minute-Holiday-Deals-at-Kohls-Up-to-40-off-free-shipping-w-49/22519050.html"
     },
     {
       "name": "StoneWars rumors",
