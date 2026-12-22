@@ -1,13 +1,6 @@
 {
- "updatedAt": 1797879156116,
- "checkedAt": 1797968369743,
+ "checkedAt": 1797968802638,
  "promos": [
-  {
-   "detail": "No code needed; free shipping on $25+ orders through Dec 21",
-   "ends": "Dec 21 (free shipping)",
-   "title": "Macy's: up to 40% off select LEGO",
-   "url": "https://hip2save.com/deals/macys-lego/"
-  },
   {
    "detail": "Free gift with $130+ spent on LEGO Harry Potter sets, one per household, while supplies last",
    "ends": "Dec 24",
@@ -16,7 +9,7 @@
    "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
   },
   {
-   "detail": "About 30-40% off listed sets, e.g. Williams FW14B $47.99, Flower Arrangement $76.99, Ford Anglia $55.99",
+   "detail": "30-40% off listed sets, e.g. Williams FW14B $47.99, Flower Arrangement $76.99, Ford Anglia $55.99",
    "ends": "No end date shown",
    "retailerUrl": "https://www.lego.com/en-us/categories/sales-and-deals",
    "title": "LEGO.com: sale on selected sets",
@@ -43,6 +36,10 @@
    "url": "https://bricksvalue.com/lego-deals"
   },
   {
+   "name": "Bricksleuth",
+   "url": "https://bricksleuth.com/en-us/themes"
+  },
+  {
    "name": "BrickDiscounts",
    "url": "https://brickdiscounts.com"
   },
@@ -55,10 +52,6 @@
    "url": "https://www.lego.com/en-us/categories/sales-and-deals"
   },
   {
-   "name": "Hip2Save (Macy's sale)",
-   "url": "https://hip2save.com/deals/macys-lego/"
-  },
-  {
    "name": "Barnes & Noble",
    "url": "https://www.barnesandnoble.com/shop/25-off-select-lego-10912"
   },
@@ -67,12 +60,17 @@
    "url": "https://stonewars.com/news/"
   },
   {
-   "name": "Brickset (Star Wars 2027)",
-   "url": "https://brickset.com/sets/theme-Star-Wars/year-2027"
+   "name": "StudSource (Star Wars 2027)",
+   "url": "https://www.studsource.shop/2026/07/11/lego-star-wars-2027-leaks/"
+  },
+  {
+   "name": "The Brick Fan (January 2027)",
+   "url": "https://www.thebrickfan.com/lego-january-2027-shopping-guide-new-release-galore/"
   },
   {
    "name": "Imagination Brickshop BrickCast",
    "url": "https://imaginationbrickshop.podbean.com/"
   }
- ]
+ ],
+ "updatedAt": 1797968802638
 }
