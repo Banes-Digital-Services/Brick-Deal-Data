@@ -1,16 +1,14 @@
 {
- "updatedAt": 1797968802638,
- "checkedAt": 1797998410857,
  "promos": [
   {
-   "detail": "Free gift with $130+ spent on LEGO Harry Potter sets, one per household, while supplies last",
+   "detail": "Free gift with $130+ spent on LEGO Harry Potter sets, while supplies last",
    "ends": "Dec 24",
    "retailerUrl": "https://www.lego.com/en-us/page/lego-offers-promotions",
    "title": "LEGO.com: free Borgin and Burkes: Floo Network (40695)",
    "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
   },
   {
-   "detail": "30-40% off listed sets, e.g. Williams FW14B $47.99, Flower Arrangement $76.99, Ford Anglia $55.99",
+   "detail": "30-40% off listed sets, e.g. Williams FW14B $47.99, Flower Arrangement $76.99, Drift & Raven Figures $14.99",
    "ends": "No end date shown",
    "retailerUrl": "https://www.lego.com/en-us/categories/sales-and-deals",
    "title": "LEGO.com: sale on selected sets",
@@ -65,12 +63,17 @@
    "url": "https://www.studsource.shop/2026/07/11/lego-star-wars-2027-leaks/"
   },
   {
-   "name": "The Brick Fan (January 2027)",
-   "url": "https://www.thebrickfan.com/lego-january-2027-shopping-guide-new-release-galore/"
+   "name": "Jay's Brick Blog",
+   "url": "https://jaysbrickblog.com/news/"
+  },
+  {
+   "name": "The Brick Fan",
+   "url": "https://www.thebrickfan.com/"
   },
   {
    "name": "Imagination Brickshop BrickCast",
    "url": "https://imaginationbrickshop.podbean.com/"
   }
- ]
+ ],
+ "updatedAt": 1798051930634
 }
