@@ -1,20 +1,18 @@
 {
- "updatedAt": 1798051930634,
- "checkedAt": 1798076660039,
  "promos": [
+  {
+   "detail": "20-50% off about 130 items, e.g. Williams FW14B $39.99, Flower Arrangement $65.99, Drift & Raven Figures $12.49. While supplies last.",
+   "ends": "Dec 31",
+   "retailerUrl": "https://www.lego.com/en-us/categories/sales-and-deals",
+   "title": "LEGO.com: End of Year sale",
+   "url": "https://www.thebrickfan.com/lego-end-of-year-2026-sale-live-on-lego-shop/"
+  },
   {
    "detail": "Free gift with $130+ spent on LEGO Harry Potter sets, while supplies last",
    "ends": "Dec 24",
    "retailerUrl": "https://www.lego.com/en-us/page/lego-offers-promotions",
    "title": "LEGO.com: free Borgin and Burkes: Floo Network (40695)",
    "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
-  },
-  {
-   "detail": "30-40% off listed sets, e.g. Williams FW14B $47.99, Flower Arrangement $76.99, Drift & Raven Figures $14.99",
-   "ends": "No end date shown",
-   "retailerUrl": "https://www.lego.com/en-us/categories/sales-and-deals",
-   "title": "LEGO.com: sale on selected sets",
-   "url": "https://www.lego.com/en-us/categories/sales-and-deals"
   },
   {
    "detail": "Doesn't combine with the Premium Member discount",
@@ -76,5 +74,6 @@
    "name": "Imagination Brickshop BrickCast",
    "url": "https://imaginationbrickshop.podbean.com/"
   }
- ]
+ ],
+ "updatedAt": 1798132025118
 }
