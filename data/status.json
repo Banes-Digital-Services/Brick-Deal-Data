@@ -1,5 +1,4 @@
 {
- "updatedAt": 1798244850697,
  "checkedAt": 1798245019634,
  "promos": [
   {
@@ -10,7 +9,21 @@
    "url": "https://www.thebrickfan.com/lego-end-of-year-2026-sale-live-on-lego-shop/"
   },
   {
-   "detail": "Doesn't combine with the Premium Member discount",
+   "detail": "With purchases of $75 or more, while supplies last",
+   "ends": "Dec 31",
+   "retailerUrl": "https://www.lego.com/en-us/page/lego-offers-promotions",
+   "title": "LEGO.com: free Gingerbread Train Ornament (40777)",
+   "url": "https://www.thebrickfan.com/lego-creator-celebration-series-gingerbread-train-ornament-40777-gwp-returns-2x-insiders-points-on-select-sets/"
+  },
+  {
+   "detail": "For LEGO Insiders members, on about 20 sets including the Iconic Trainer Moments Poké Ball",
+   "ends": "Dec 31",
+   "retailerUrl": "https://www.lego.com/en-us/page/lego-offers-promotions",
+   "title": "LEGO.com: double Insiders points on selected sets",
+   "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
+  },
+  {
+   "detail": "Last day. Doesn't combine with the Premium Member discount",
    "ends": "Dec 26",
    "retailerUrl": "https://www.barnesandnoble.com/shop/25-off-select-lego-10912",
    "title": "Barnes & Noble: 25% off select LEGO",
@@ -34,28 +47,16 @@
    "url": "https://bricksleuth.com/en-us/themes"
   },
   {
-   "name": "BrickDiscounts",
-   "url": "https://brickdiscounts.com"
-  },
-  {
-   "name": "Brickfact",
-   "url": "https://brickfact.com/deals"
-  },
-  {
    "name": "LEGO.com offers",
    "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
-  },
-  {
-   "name": "LEGO.com sales and deals",
-   "url": "https://www.lego.com/en-us/categories/sales-and-deals"
   },
   {
    "name": "Barnes & Noble",
    "url": "https://www.barnesandnoble.com/shop/25-off-select-lego-10912"
   },
   {
-   "name": "DealNews",
-   "url": "https://www.dealnews.com/LEGO-Holiday-Deals-at-Walmart-Up-to-66-off-free-shipping-w-35/22519362.html"
+   "name": "The Brick Fan",
+   "url": "https://www.thebrickfan.com/"
   },
   {
    "name": "StoneWars",
@@ -70,16 +71,17 @@
    "url": "https://jaysbrickblog.com/news/"
   },
   {
-   "name": "The Brick Fan",
-   "url": "https://www.thebrickfan.com/"
-  },
-  {
    "name": "Brick Watchlist",
    "url": "https://www.brickwatchlist.com/blog"
   },
   {
-   "name": "GameRant",
-   "url": "https://gamerant.com/lego-architecture-21070-angkor-wat-full-leaked-details-rumor-roundup/"
+   "name": "ScreenRant",
+   "url": "https://screenrant.com/lego-lord-of-the-rings-leaked-helms-deep-set-2027/"
+  },
+  {
+   "name": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/New-leaks-reveal-details-about-LEGO-Pokemon-sets-for-2027.1476977.0.html"
   }
- ]
+ ],
+ "updatedAt": 1798320025236
 }
