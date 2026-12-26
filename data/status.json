@@ -1,20 +1,12 @@
 {
- "updatedAt": 1798132025118,
- "checkedAt": 1798147021130,
+ "updatedAt": 1798244850697,
  "promos": [
   {
-   "detail": "20-50% off about 130 items, e.g. Williams FW14B $39.99, Flower Arrangement $65.99, Drift & Raven Figures $12.49. While supplies last.",
+   "detail": "20-50% off selected sets, e.g. Williams FW14B $39.99, Flower Arrangement $65.99, Kakamora Barge $59.99. While supplies last.",
    "ends": "Dec 31",
    "retailerUrl": "https://www.lego.com/en-us/categories/sales-and-deals",
    "title": "LEGO.com: End of Year sale",
    "url": "https://www.thebrickfan.com/lego-end-of-year-2026-sale-live-on-lego-shop/"
-  },
-  {
-   "detail": "Free gift with $130+ spent on LEGO Harry Potter sets, while supplies last",
-   "ends": "Dec 24",
-   "retailerUrl": "https://www.lego.com/en-us/page/lego-offers-promotions",
-   "title": "LEGO.com: free Borgin and Burkes: Floo Network (40695)",
-   "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
   },
   {
    "detail": "Doesn't combine with the Premium Member discount",
@@ -45,6 +37,10 @@
    "url": "https://brickdiscounts.com"
   },
   {
+   "name": "Brickfact",
+   "url": "https://brickfact.com/deals"
+  },
+  {
    "name": "LEGO.com offers",
    "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
   },
@@ -55,6 +51,10 @@
   {
    "name": "Barnes & Noble",
    "url": "https://www.barnesandnoble.com/shop/25-off-select-lego-10912"
+  },
+  {
+   "name": "DealNews",
+   "url": "https://www.dealnews.com/LEGO-Holiday-Deals-at-Walmart-Up-to-66-off-free-shipping-w-35/22519362.html"
   },
   {
    "name": "StoneWars",
@@ -73,8 +73,12 @@
    "url": "https://www.thebrickfan.com/"
   },
   {
-   "name": "Imagination Brickshop BrickCast",
-   "url": "https://imaginationbrickshop.podbean.com/"
+   "name": "Brick Watchlist",
+   "url": "https://www.brickwatchlist.com/blog"
+  },
+  {
+   "name": "GameRant",
+   "url": "https://gamerant.com/lego-architecture-21070-angkor-wat-full-leaked-details-rumor-roundup/"
   }
  ]
 }
