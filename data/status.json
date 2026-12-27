@@ -1,6 +1,4 @@
 {
- "updatedAt": 1798320025236,
- "checkedAt": 1798402606085,
  "promos": [
   {
    "detail": "20-50% off selected sets, e.g. Williams FW14B $39.99, Flower Arrangement $65.99, Kakamora Barge $59.99. While supplies last.",
@@ -17,21 +15,14 @@
    "url": "https://www.thebrickfan.com/lego-creator-celebration-series-gingerbread-train-ornament-40777-gwp-returns-2x-insiders-points-on-select-sets/"
   },
   {
-   "detail": "For LEGO Insiders members, on about 20 sets including the Iconic Trainer Moments Poké Ball",
+   "detail": "For LEGO Insiders members, on 18 sets including the Iconic Trainer Moments Poké Ball and Minas Tirith",
    "ends": "Dec 31",
    "retailerUrl": "https://www.lego.com/en-us/page/lego-offers-promotions",
    "title": "LEGO.com: double Insiders points on selected sets",
    "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
   },
   {
-   "detail": "Last day. Doesn't combine with the Premium Member discount",
-   "ends": "Dec 26",
-   "retailerUrl": "https://www.barnesandnoble.com/shop/25-off-select-lego-10912",
-   "title": "Barnes & Noble: 25% off select LEGO",
-   "url": "https://www.barnesandnoble.com/shop/25-off-select-lego-10912"
-  },
-  {
-   "detail": "With any $75 LEGO purchase shipped to home; toggle it at checkout; while supplies last",
+   "detail": "With any $75 LEGO purchase shipped to home; tick it at checkout; while supplies last",
    "ends": "Dec 31",
    "retailerUrl": "https://www.barnesandnoble.com/terms/261126-free-lego-minifigure-bookends-with-any-usd75-lego-purchase",
    "title": "Barnes & Noble: free LEGO Minifigure Bookends",
@@ -48,12 +39,16 @@
    "url": "https://bricksleuth.com/en-us/themes"
   },
   {
+   "name": "Brickfact",
+   "url": "https://brickfact.com/deals"
+  },
+  {
    "name": "LEGO.com offers",
    "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
   },
   {
    "name": "Barnes & Noble",
-   "url": "https://www.barnesandnoble.com/shop/25-off-select-lego-10912"
+   "url": "https://www.barnesandnoble.com/terms/261126-free-lego-minifigure-bookends-with-any-usd75-lego-purchase"
   },
   {
    "name": "The Brick Fan",
@@ -76,12 +71,9 @@
    "url": "https://www.brickwatchlist.com/blog"
   },
   {
-   "name": "ScreenRant",
-   "url": "https://screenrant.com/lego-lord-of-the-rings-leaked-helms-deep-set-2027/"
-  },
-  {
    "name": "Notebookcheck",
    "url": "https://www.notebookcheck.net/New-leaks-reveal-details-about-LEGO-Pokemon-sets-for-2027.1476977.0.html"
   }
- ]
+ ],
+ "updatedAt": 1798403200000
 }
