@@ -1,6 +1,5 @@
 {
- "updatedAt": 1798481227976,
- "checkedAt": 1798481227976,
+ "checkedAt": 1798561595943,
  "promos": [
   {
    "detail": "20-50% off selected sets, e.g. Williams FW14B $39.99, Flower Arrangement $65.99, Kakamora Barge $59.99. While supplies last.",
@@ -10,7 +9,7 @@
    "url": "https://www.thebrickfan.com/lego-end-of-year-2026-sale-live-on-lego-shop/"
   },
   {
-   "detail": "With purchases of $75 or more, while supplies last",
+   "detail": "With purchases of $75 or more, while supplies last. Check your cart, since the gift may already have run out",
    "ends": "Dec 31",
    "retailerUrl": "https://www.lego.com/en-us/page/lego-offers-promotions",
    "title": "LEGO.com: free Gingerbread Train Ornament (40777)",
@@ -41,10 +40,6 @@
    "url": "https://bricksleuth.com/en-us/themes"
   },
   {
-   "name": "Brickfact",
-   "url": "https://brickfact.com/deals"
-  },
-  {
    "name": "LEGO.com offers",
    "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
   },
@@ -73,8 +68,9 @@
    "url": "https://www.brickwatchlist.com/blog"
   },
   {
-   "name": "Notebookcheck",
-   "url": "https://www.notebookcheck.net/New-leaks-reveal-details-about-LEGO-Pokemon-sets-for-2027.1476977.0.html"
+   "name": "Hip2Save",
+   "url": "https://hip2save.com/deals/lego-sale/"
   }
- ]
+ ],
+ "updatedAt": 1798561595943
 }
