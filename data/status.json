@@ -1,9 +1,7 @@
 {
- "updatedAt": 1798561595943,
- "checkedAt": 1798658052097,
  "promos": [
   {
-   "detail": "20-50% off selected sets, e.g. Williams FW14B $39.99, Flower Arrangement $65.99, Kakamora Barge $59.99. While supplies last.",
+   "detail": "20-50% off selected sets, e.g. Williams FW14B $39.99, Flying Ford Anglia $55.99, Hogwarts House Crest $39.99. While supplies last.",
    "ends": "Dec 31",
    "retailerUrl": "https://www.lego.com/en-us/categories/sales-and-deals",
    "title": "LEGO.com: End of Year sale",
@@ -41,6 +39,10 @@
    "url": "https://bricksleuth.com/en-us/themes"
   },
   {
+   "name": "Brickfact",
+   "url": "https://brickfact.com/deals"
+  },
+  {
    "name": "LEGO.com offers",
    "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
   },
@@ -53,6 +55,10 @@
    "url": "https://www.thebrickfan.com/"
   },
   {
+   "name": "Hip2Save",
+   "url": "https://hip2save.com/deals/lego-sale/"
+  },
+  {
    "name": "StoneWars",
    "url": "https://stonewars.com/news/"
   },
@@ -63,14 +69,7 @@
   {
    "name": "Jay's Brick Blog",
    "url": "https://jaysbrickblog.com/news/"
-  },
-  {
-   "name": "Brick Watchlist",
-   "url": "https://www.brickwatchlist.com/blog"
-  },
-  {
-   "name": "Hip2Save",
-   "url": "https://hip2save.com/deals/lego-sale/"
   }
- ]
+ ],
+ "updatedAt": 1798658650433
 }
