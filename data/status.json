@@ -1,27 +1,19 @@
 {
- "updatedAt": 1798658650433,
- "checkedAt": 1798766306000,
+ "checkedAt": 1798766850921,
  "promos": [
   {
-   "detail": "20-50% off selected sets, e.g. Williams FW14B $39.99, Flying Ford Anglia $55.99, Hogwarts House Crest $39.99. While supplies last.",
+   "detail": "20-50% off selected sets, e.g. Williams FW14B $39.99, Flying Ford Anglia $55.99, Kakamora Barge $59.99. While supplies last.",
    "ends": "Dec 31",
    "retailerUrl": "https://www.lego.com/en-us/categories/sales-and-deals",
    "title": "LEGO.com: End of Year sale",
    "url": "https://www.thebrickfan.com/lego-end-of-year-2026-sale-live-on-lego-shop/"
   },
   {
-   "detail": "With purchases of $75 or more, while supplies last. Check your cart, since the gift may already have run out",
+   "detail": "Last day. For LEGO Insiders members, on 18 sets including the Iconic Trainer Moments Poké Ball and Minas Tirith",
    "ends": "Dec 31",
-   "retailerUrl": "https://www.lego.com/en-us/page/lego-offers-promotions",
-   "title": "LEGO.com: free Gingerbread Train Ornament (40777)",
-   "url": "https://www.thebrickfan.com/lego-creator-celebration-series-gingerbread-train-ornament-40777-gwp-returns-2x-insiders-points-on-select-sets/"
-  },
-  {
-   "detail": "For LEGO Insiders members, on 18 sets including the Iconic Trainer Moments Poké Ball and Minas Tirith",
-   "ends": "Dec 31",
-   "retailerUrl": "https://www.lego.com/en-us/page/lego-offers-promotions",
+   "retailerUrl": "https://www.lego.com/en-us/categories/lego-offers-promotions/2x-points",
    "title": "LEGO.com: double Insiders points on selected sets",
-   "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
+   "url": "https://www.thebrickfan.com/last-day-for-2x-insiders-points-on-select-sets-december-2026/"
   },
   {
    "detail": "With any $75 LEGO purchase shipped to home; tick it at checkout; while supplies last",
@@ -71,6 +63,11 @@
   {
    "name": "Jay's Brick Blog",
    "url": "https://jaysbrickblog.com/news/"
+  },
+  {
+   "name": "BrickUltra",
+   "url": "https://www.brickultra.com/lego-star-wars-2027-rumors/"
   }
- ]
+ ],
+ "updatedAt": 1798766850921
 }
