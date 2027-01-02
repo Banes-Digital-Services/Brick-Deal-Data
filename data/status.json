@@ -1,26 +1,19 @@
 {
- "checkedAt": 1798766850921,
+ "checkedAt": 1798854780039,
  "promos": [
   {
-   "detail": "20-50% off selected sets, e.g. Williams FW14B $39.99, Flying Ford Anglia $55.99, Kakamora Barge $59.99. While supplies last.",
-   "ends": "Dec 31",
+   "detail": "237-piece booth with two minifigures, free with any $200 LEGO purchase; while stocks last",
+   "ends": "Jan 10, 2027",
+   "retailerUrl": "https://www.lego.com/en-us/page/lego-offers-promotions",
+   "title": "LEGO.com: free Ticket Booth (50029) with $200+",
+   "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
+  },
+  {
+   "detail": "e.g. Williams FW14B $39.99, Flying Ford Anglia $55.99, Kakamora Barge $59.99. No end date given; while supplies last.",
+   "ends": "",
    "retailerUrl": "https://www.lego.com/en-us/categories/sales-and-deals",
-   "title": "LEGO.com: End of Year sale",
-   "url": "https://www.thebrickfan.com/lego-end-of-year-2026-sale-live-on-lego-shop/"
-  },
-  {
-   "detail": "Last day. For LEGO Insiders members, on 18 sets including the Iconic Trainer Moments Poké Ball and Minas Tirith",
-   "ends": "Dec 31",
-   "retailerUrl": "https://www.lego.com/en-us/categories/lego-offers-promotions/2x-points",
-   "title": "LEGO.com: double Insiders points on selected sets",
-   "url": "https://www.thebrickfan.com/last-day-for-2x-insiders-points-on-select-sets-december-2026/"
-  },
-  {
-   "detail": "With any $75 LEGO purchase shipped to home; tick it at checkout; while supplies last",
-   "ends": "Dec 31",
-   "retailerUrl": "https://www.barnesandnoble.com/terms/261126-free-lego-minifigure-bookends-with-any-usd75-lego-purchase",
-   "title": "Barnes & Noble: free LEGO Minifigure Bookends",
-   "url": "https://www.barnesandnoble.com/terms/261126-free-lego-minifigure-bookends-with-any-usd75-lego-purchase"
+   "title": "LEGO.com: up to 50% off selected sets",
+   "url": "https://hip2save.com/deals/lego-sale/"
   }
  ],
  "sources": [
@@ -33,24 +26,20 @@
    "url": "https://bricksleuth.com/en-us/themes"
   },
   {
-   "name": "Brickfact",
-   "url": "https://brickfact.com/deals"
-  },
-  {
    "name": "LEGO.com offers",
    "url": "https://www.lego.com/en-us/page/lego-offers-promotions"
   },
   {
-   "name": "Barnes & Noble",
-   "url": "https://www.barnesandnoble.com/terms/261126-free-lego-minifigure-bookends-with-any-usd75-lego-purchase"
+   "name": "Hip2Save",
+   "url": "https://hip2save.com/deals/lego-sale/"
   },
   {
    "name": "The Brick Fan",
-   "url": "https://www.thebrickfan.com/"
+   "url": "https://www.thebrickfan.com/lego-2027-sets-now-available-100-new-sets/"
   },
   {
-   "name": "Hip2Save",
-   "url": "https://hip2save.com/deals/lego-sale/"
+   "name": "Jay's Brick Blog",
+   "url": "https://jaysbrickblog.com/news/"
   },
   {
    "name": "StoneWars",
@@ -61,13 +50,13 @@
    "url": "https://www.studsource.shop/2026/07/11/lego-star-wars-2027-leaks/"
   },
   {
-   "name": "Jay's Brick Blog",
-   "url": "https://jaysbrickblog.com/news/"
-  },
-  {
    "name": "BrickUltra",
    "url": "https://www.brickultra.com/lego-star-wars-2027-rumors/"
+  },
+  {
+   "name": "Brickset",
+   "url": "https://brickset.com/sets/theme-Star-Wars/year-2027"
   }
  ],
- "updatedAt": 1798766850921
+ "updatedAt": 1798854780039
 }
